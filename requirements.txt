@@ -1,0 +1,10 @@
+# ── Dependencias de la API ─────────────────────────────────────────────────
+# Instalar con: pip install -r requirements.txt
+
+fastapi==0.111.0          # Framework web principal
+uvicorn[standard]==0.29.0 # Servidor ASGI para correr FastAPI
+sqlalchemy==2.0.30        # ORM para la base de datos
+passlib[bcrypt]==1.7.4    # Hash seguro de contraseñas (bcrypt)
+python-jose[cryptography]==3.3.0  # Generación y verificación de tokens JWT
+python-multipart==0.0.9   # Necesario para OAuth2PasswordRequestForm (login)
+pydantic[email]==2.7.1    # Validación de datos (incluido con FastAPI)
